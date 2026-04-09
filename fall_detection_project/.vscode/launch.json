@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "▶ Run Fall Detector (Webcam)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/fall_detector.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "▶ Run Fall Detector (Video File)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/fall_detector.py",
+      "args": ["--source", "test_video.mp4"],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "🌐 Run Flask GPS Server",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ],
+  "compounds": [
+    {
+      "name": "🚀 Launch Both (Detector + Flask)",
+      "configurations": [
+        "🌐 Run Flask GPS Server",
+        "▶ Run Fall Detector (Webcam)"
+      ]
+    }
+  ]
+}
